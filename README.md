@@ -35,10 +35,3 @@
 |---|---|---|
 | [grace-tws-ml](https://github.com/Kishorehydro/grace-tws-ml) | Reconstructs GRACE water storage from land-surface drivers. On a held-out 2017–2024 period a Transformer reached basin NSE 0.74, against 0.71 for LSTM and 0.68 for ridge. | Python, PyTorch, xarray |
 | [TWS100](https://github.com/Kishorehydro/TWS100) | GUI for century-scale water storage reconstruction, comparison with five published datasets, trends and SHAP sensitivity, for any large river basin. | MATLAB |
-
-### 📊 GitHub stats
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kishorehydro&show_icons=true&hide_border=true&count_private=true&theme=transparent" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kishorehydro&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
-</p>
