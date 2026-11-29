@@ -60,7 +60,7 @@ I'm a PhD researcher in Civil Engineering (Hydraulics) at **IIT Roorkee**. I bui
       <img src="https://img.shields.io/badge/Python-11698E?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/PyTorch-11698E?style=flat-square&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/xarray-11698E?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Kishorehydro/TWS100"><img src="https://raw.githubusercontent.com/Kishorehydro/grace-tws-ml/main/results/figures/nse_maps.png" alt="Model skill maps" width="100%"/></a>
+      <a href="https://github.com/Kishorehydro/TWS100"><img src="https://github.com/user-attachments/assets/50f620f7-f057-480b-b8a9-c99fef6fc722" alt="TWS100 interface" width="100%"/></a>
       <h3><a href="https://github.com/Kishorehydro/TWS100">TWS100</a></h3>
       A GUI for century-scale water storage reconstruction for any large river basin, with comparison against five published datasets, trend detection and SHAP sensitivity analysis.
       <br/><br/>
