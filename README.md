@@ -1,71 +1,83 @@
-<h1 align="center">Hi 👋, I'm Nabakishor Garai</h1>
-<h3 align="center">Data scientist · Machine learning for satellite and climate data · PhD researcher at IIT Roorkee</h3>
+<p align="center">
+  <img src="assets/water-stripes.svg" width="100%" alt="Namaskar, I'm Nabakishor Garai. Banner of water-storage stripes for the Godavari basin, 1948–2024"/>
+</p>
+<p align="center"><sub><i>Each stripe is one year of land water storage in India's Godavari basin, 1948–2024: brown is drier than average, teal is wetter. The values come from my own ML reconstruction (<a href="https://github.com/Kishorehydro/grace-tws-ml">grace-tws-ml</a>).</i></sub></p>
+
+<h3 align="center">Namaskar 🙏 I turn satellite and climate data into models that explain where water goes.</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=GRACE+water+storage+reconstruction;LSTMs+and+Transformers+for+spatio-temporal+data;Drought+and+flood+risk+analytics;Open+to+data+scientist+and+ML+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=1F8A70&center=true&vCenter=true&width=640&lines=GRACE+water+storage+reconstruction;LSTMs+and+Transformers+for+spatio-temporal+data;Drought+and+flood+risk+analytics;Open+to+data+scientist+and+ML+roles" alt="Focus areas"/>
 </p>
 
-# 💫 About Me:
-I'm a PhD researcher in Civil Engineering (Hydraulics) at **IIT Roorkee**. I build machine learning and statistical models on large satellite and climate datasets (GRACE/GRACE-FO, ERA5, GLDAS, IMD), mostly to reconstruct and explain changes in terrestrial water storage.
+<p align="center">
+  <a href="https://www.linkedin.com/in/nabakishor-g-02ba17208/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:nabakishorofficial@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Gmail"/></a>
+  <a href="https://doi.org/10.1007/s00190-026-02098-x"><img src="https://img.shields.io/badge/Journal_of_Geodesy-2026-1F8A70?style=for-the-badge&logo=bookstack&logoColor=white" alt="Journal of Geodesy 2026"/></a>
+</p>
 
-- 🔭 Co-developed an ensemble ML reconstruction of global gridded water storage for 1980–2024, published in [Journal of Geodesy (2026)](https://doi.org/10.1007/s00190-026-02098-x)
-- 🧠 Build LSTM and Transformer models for spatio-temporal prediction, and explain them with SHAP
-- 📊 Statistics: copulas, extreme-value analysis, Mann–Kendall and Sen's slope trend tests
-- 🌱 Currently learning geospatial foundation models (Prithvi, TerraTorch), TorchGeo and Google Earth Engine
+## 🌊 About me
+PhD researcher in Civil Engineering (Hydraulics) at **IIT Roorkee**, from West Bengal. Satellites like GRACE weigh the water stored on land from space; I build machine learning models that fill the gaps in that record, extend it back in time and explain what drives it.
+
+- 🛰️ Co-developed an ensemble ML reconstruction of global water storage for 1980–2024 ([Journal of Geodesy, 2026](https://doi.org/10.1007/s00190-026-02098-x))
+- 🧠 LSTM and Transformer models for gridded time series, explained with SHAP
+- 📊 Copulas, extreme-value analysis and trend tests for drought and flood risk
 - 💼 Open to **data scientist, ML engineer and research scientist** roles in Earth observation, climate and risk analytics
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/nabakishor-g-02ba17208/) or at **nabakishorofficial@gmail.com**
 
-# 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/nabakishor-g-02ba17208/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:nabakishorofficial@gmail.com)
-[![Journal of Geodesy](https://img.shields.io/badge/Publication-Journal_of_Geodesy_2026-1f6feb?style=for-the-badge&logo=bookstack&logoColor=white)](https://doi.org/10.1007/s00190-026-02098-x)
+## 🔁 From satellite to decision
+```mermaid
+flowchart LR
+    A["🛰️ Satellites and reanalysis<br/>GRACE · ERA5 · GLDAS · IMD"] --> B["🧹 Clean and align<br/>xarray · NetCDF · gap filling"]
+    B --> C["🧠 Learn<br/>RF · LSTM · Transformer · ensembles"]
+    C --> D["🔍 Explain and test<br/>SHAP · NSE/KGE · trends · copulas"]
+    D --> E["📍 Decide<br/>drought, flood and groundwater risk"]
+```
 
-# 💻 Tech Stack:
-**Languages**<br/>
+## 🤝 How I can help your team
+| If you work on… | I bring |
+|---|---|
+| Earth observation analytics | Experience turning raw satellite grids into validated products, including gap filling and multi-dataset comparison |
+| Climate and catastrophe risk | Drought indices, copula models of joint extremes, trend detection, and long reconstructions for return-period analysis |
+| Time-series ML | Sequence models (LSTM, Transformer) tested against simple baselines on held-out periods, not just training data |
+| Research to product | A MATLAB GUI (TWS100) that lets non-programmers run the full analysis for any large basin |
+
+## 💻 Tech stack
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![MATLAB](https://img.shields.io/badge/MATLAB-e86e1c?style=for-the-badge&logo=mathworks&logoColor=white)
-
-**Machine learning and data**<br/>
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white)
 ![xarray](https://img.shields.io/badge/xarray-4A90D9?style=for-the-badge)
-![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=for-the-badge)
 ![SHAP](https://img.shields.io/badge/SHAP-FF0D57?style=for-the-badge)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-
-**Geospatial and Earth observation**<br/>
 ![Google Earth Engine](https://img.shields.io/badge/Google_Earth_Engine-4285F4?style=for-the-badge&logo=googleearth&logoColor=white)
 ![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white)
-![NetCDF](https://img.shields.io/badge/NetCDF-1E6E8C?style=for-the-badge)
-![GRACE](https://img.shields.io/badge/GRACE%2FGRACE--FO-0B3C49?style=for-the-badge)
-![HEC-RAS](https://img.shields.io/badge/HEC--RAS_·_HEC--HMS_·_MODFLOW-555555?style=for-the-badge)
-
-**Tools**<br/>
 ![Jupyter](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
-# 🚀 Featured Projects:
-| Project | What it does | Result | Stack |
+## 🚀 Featured projects
+| Project | What it does | Result |
+|---|---|---|
+| [grace-tws-ml](https://github.com/Kishorehydro/grace-tws-ml) | Predicts monthly GRACE water storage from GLDAS and ERA5 drivers and reconstructs the Godavari basin for 1948–2024 | Transformer basin NSE **0.74** on held-out 2017–2024 (LSTM 0.71, ridge 0.68, RF 0.61) |
+| [TWS100](https://github.com/Kishorehydro/TWS100) | MATLAB GUI for century-scale reconstruction, comparison with five published datasets, trends and SHAP sensitivity | Runs for any river basin larger than 63,000 km² |
+
+## 🌱 Learning in public
+I'm adding one project at a time as I learn industry geospatial ML tools:
+
+| # | Project | Tools | Status |
 |---|---|---|---|
-| [grace-tws-ml](https://github.com/Kishorehydro/grace-tws-ml) | Predicts monthly GRACE water storage from GLDAS and ERA5 drivers and reconstructs 1948–2024 for the Godavari basin | Transformer basin NSE **0.74** on held-out 2017–2024 (LSTM 0.71, ridge 0.68, RF 0.61) | Python, PyTorch, xarray |
-| [TWS100](https://github.com/Kishorehydro/TWS100) | GUI for century-scale water storage reconstruction, comparison with five published datasets, trends and SHAP sensitivity, for any large river basin | Works on any basin over 63,000 km² | MATLAB, RF, ANN, SHAP |
+| 1 | Exploring GRACE with xarray | xarray, NetCDF | 🟡 in progress |
+| 2 | Streamflow LSTMs on Indian catchments | neuralhydrology, SHAP | ⚪ next |
+| 3 | Flood mapping from Sentinel-1 radar | Google Earth Engine | ⚪ planned |
+| 4 | Fine-tuning a geospatial foundation model (Prithvi) | TerraTorch | ⚪ planned |
 
-# 📄 Publications:
+## 📄 Publications
 - Anjaneyulu, R., **Garai, N.**, Abhishek, Zhao, W. (2026). Improved grid-based semi-centennial reconstruction and diagnostic assessment of global water storage leveraging ensemble machine learning. *Journal of Geodesy*. [doi:10.1007/s00190-026-02098-x](https://doi.org/10.1007/s00190-026-02098-x)
 - **Garai, N.**, Abhishek, Anjaneyulu, R. Robust depletion and recovery of global groundwater: pathways for effective policymaking. *Earth's Future* (in revision).
 - **Garai, N.**, Abhishek, Chander, S. Centennial variations in terrestrial water storage: a GUI application. *Journal of Hydrology: Regional Studies* (under review).
 
-# 📊 GitHub Stats:
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kishorehydro&theme=dark&hide_border=false&include_all_commits=true&count_private=true&hide_rank=true&show_icons=true" alt="GitHub stats"/>
-</p>
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=Kishorehydro&theme=dark&hide_border=false" alt="GitHub streak"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kishorehydro&theme=dark&hide_border=false&layout=compact&size_weight=0.5&count_weight=0.5" alt="Top languages"/>
+## 📊 Activity
+<p>
+  <img height="160" src="https://streak-stats.demolab.com/?user=Kishorehydro&theme=transparent&ring=1F8A70&fire=E0A23B&currStreakNum=1F8A70&sideLabels=1F8A70&currStreakLabel=1F8A70&hide_border=true" alt="GitHub streak"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kishorehydro&layout=compact&size_weight=0.5&count_weight=0.5&theme=transparent&title_color=1F8A70&hide_border=true" alt="Top languages"/>
 </p>
