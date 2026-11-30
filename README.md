@@ -3,7 +3,7 @@
 </p>
 <p align="center"><sub><i>Each stripe is one year of land water storage in India's Godavari basin, 1948–2024: brown is drier than average, teal is wetter. The values come from my own ML reconstruction (<a href="https://github.com/Kishorehydro/grace-tws-ml">grace-tws-ml</a>).</i></sub></p>
 
-<h3 align="center">Namaskar 🙏 I turn satellite and climate data into models that explain where water goes.</h3>
+<h3 align="center">🙏 I turn satellite and climate data into models that explain where water goes.</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=1F8A70&center=true&vCenter=true&width=640&lines=GRACE+water+storage+reconstruction;LSTMs+and+Transformers+for+spatio-temporal+data;Drought+and+flood+risk+analytics;Open+to+data+scientist+and+ML+roles" alt="Focus areas"/>
