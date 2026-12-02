@@ -21,6 +21,7 @@ PhD researcher in Civil Engineering (Hydraulics) at **IIT Roorkee**, from West B
 
 - 🛰️ Co-developed an ensemble ML reconstruction of global water storage for 1980–2024 ([Journal of Geodesy, 2026](https://doi.org/10.1007/s00190-026-02098-x))
 - 🧠 LSTM and Transformer models for gridded time series, explained with SHAP
+- 🔬 Currently building **GRACEFormer**, a Transformer for reconstructing GRACE water storage (manuscript in preparation)
 - 📊 Copulas, extreme-value analysis and trend tests for drought and flood risk
 - 💼 Open to **data scientist, ML engineer and research scientist** roles in Earth observation, climate and risk analytics
 
@@ -60,6 +61,7 @@ flowchart LR
 | Project | What it does | Result |
 |---|---|---|
 | [grace-tws-ml](https://github.com/Kishorehydro/grace-tws-ml) | Predicts monthly GRACE water storage from GLDAS and ERA5 drivers and reconstructs the Godavari basin for 1948–2024 | Transformer basin NSE **0.74** on held-out 2017–2024 (LSTM 0.71, ridge 0.68, RF 0.61) |
+| GRACEFormer *(ongoing)* | Transformer model for reconstructing GRACE/GRACE-FO water storage anomalies, benchmarked against climatology, linear, RF, ANN and LSTM baselines | Manuscript in preparation; code released on publication |
 | [TWS100](https://github.com/Kishorehydro/TWS100) | MATLAB GUI for century-scale reconstruction, comparison with five published datasets, trends and SHAP sensitivity | Runs for any river basin larger than 63,000 km² |
 
 ## 🌱 Learning in public
