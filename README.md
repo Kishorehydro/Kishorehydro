@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nabakishor-g-02ba17208/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://scholar.google.com/citations?user=7AC0MNgAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?logo=googlescholar&logoColor=white&style=for-the-badge" alt="Google Scholar"/></a>
   <a href="mailto:nabakishorofficial@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Gmail"/></a>
   <a href="https://doi.org/10.1007/s00190-026-02098-x"><img src="https://img.shields.io/badge/Journal_of_Geodesy-2026-1F8A70?style=for-the-badge&logo=bookstack&logoColor=white" alt="Journal of Geodesy 2026"/></a>
 </p>
