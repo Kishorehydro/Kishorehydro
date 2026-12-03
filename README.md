@@ -77,7 +77,7 @@ I'm adding one project at a time as I learn industry geospatial ML tools:
 ## 📄 Publications
 - Anjaneyulu, R., **Garai, N.**, Abhishek, Zhao, W. (2026). Improved grid-based semi-centennial reconstruction and diagnostic assessment of global water storage leveraging ensemble machine learning. *Journal of Geodesy*. [doi:10.1007/s00190-026-02098-x](https://doi.org/10.1007/s00190-026-02098-x)
 - **Garai, N.**, Abhishek, Anjaneyulu, R. Robust depletion and recovery of global groundwater: pathways for effective policymaking. *Earth's Future* (in revision).
-- **Garai, N.**, Abhishek, Chander, S. Centennial variations in terrestrial water storage: a GUI application. *Journal of Hydrology: Regional Studies* (under review).
+- **Garai, N.**, Abhishek, Chander, S. TWS100: An Open-Source GUI for Multi-decadal Terrestrial Water Storage Anomaly Reconstruction and Groundwater Assessment. *Journal of Hydrology: Regional Studies* (in revision).
 
 ## 📊 Activity
 <p>
