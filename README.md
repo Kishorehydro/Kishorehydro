@@ -60,7 +60,7 @@ flowchart LR
 ## 🚀 Featured projects
 | Project | What it does | Result |
 |---|---|---|
-| [grace-tws-ml](https://github.com/Kishorehydro/grace-tws-ml) | Predicts monthly GRACE water storage from GLDAS and ERA5 drivers and reconstructs the Godavari basin for 1948–2024 | Transformer basin NSE **0.74** on held-out 2017–2024 (LSTM 0.71, ridge 0.68, RF 0.61) |
+| [grace-tws-ml](https://github.com/Kishorehydro/grace-tws-ml) | Predicts monthly GRACE water storage from GLDAS and ERA5 drivers and reconstructs the Godavari basin for 1948–2024 | Transformer basin NSE **0.72 ± 0.04** over 10 seeds on held-out 2017–2024 (ridge 0.68, LSTM 0.66, RF 0.61); unit-tested with CI |
 | GRACEFormer *(ongoing)* | Transformer model for reconstructing GRACE/GRACE-FO water storage anomalies, benchmarked against climatology, linear, RF, ANN and LSTM baselines | Manuscript in preparation; code released on publication |
 | [TWS100](https://github.com/Kishorehydro/TWS100) | MATLAB GUI for century-scale reconstruction, comparison with five published datasets, trends and SHAP sensitivity | Runs for any river basin larger than 63,000 km² |
 
