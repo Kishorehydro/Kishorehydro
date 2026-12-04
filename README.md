@@ -4,6 +4,7 @@
 <p align="center"><sub><i>Each stripe is one year of land water storage in India's Godavari basin, 1948–2024: brown is drier than average, teal is wetter. The values come from my own ML reconstruction (<a href="https://github.com/Kishorehydro/grace-tws-ml">grace-tws-ml</a>).</i></sub></p>
 
 <h3 align="center">🙏 I turn satellite and climate data into models that explain where water goes.</h3>
+<p align="center"><b>Satellite hydrology · GRACE water storage · Scientific machine learning</b></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=1F8A70&center=true&vCenter=true&width=640&lines=GRACE+water+storage+reconstruction;LSTMs+and+Transformers+for+spatio-temporal+data;Drought+and+flood+risk+analytics;Open+to+data+scientist+and+ML+roles" alt="Focus areas"/>
@@ -23,15 +24,17 @@ PhD researcher in Civil Engineering (Hydraulics) at **IIT Roorkee**, from West B
 - 🧠 LSTM and Transformer models for gridded time series, explained with SHAP
 - 🔬 Currently building **GRACEFormer**, a Transformer for reconstructing GRACE water storage (manuscript in preparation)
 - 📊 Copulas, extreme-value analysis and trend tests for drought and flood risk
-- 💼 Open to **data scientist, ML engineer and research scientist** roles in Earth observation, climate and risk analytics
+- 💼 Open to **postdoctoral and research collaborations**, and to **data scientist, ML engineer and research scientist** roles in Earth observation, climate and risk analytics
 
-## 🔁 From satellite to decision
+**Research interests:** terrestrial water storage reconstruction from GRACE/GRACE-FO · multi-source satellite data fusion · climatic versus human drivers of water storage change · ML for geospatial time series · drought, groundwater depletion and hydroclimatic extremes
+
+## 🔁 How I reconstruct water storage
 ```mermaid
 flowchart LR
-    A["🛰️ Satellites and reanalysis<br/>GRACE · ERA5 · GLDAS · IMD"] --> B["🧹 Clean and align<br/>xarray · NetCDF · gap filling"]
-    B --> C["🧠 Learn<br/>RF · LSTM · Transformer · ensembles"]
-    C --> D["🔍 Explain and test<br/>SHAP · NSE/KGE · trends · copulas"]
-    D --> E["📍 Decide<br/>drought, flood and groundwater risk"]
+    A["🛰️ GRACE/GRACE-FO mascons<br/>+ GLDAS · ERA5 drivers"] --> B["🧹 Harmonise<br/>0.5° monthly grid · gap audit"]
+    B --> C["🧠 Train on a time split<br/>ridge · RF · LSTM · Transformer"]
+    C --> D["🔍 Evaluate<br/>held-out GRACE-FO years · per-cell NSE · 10 seeds"]
+    D --> E["📈 Reconstruct and explain<br/>1948–2024 · trends · SHAP · drought"]
 ```
 
 ## 🤝 How I can help your team
@@ -64,8 +67,8 @@ flowchart LR
 | GRACEFormer *(ongoing)* | Transformer model for reconstructing GRACE/GRACE-FO water storage anomalies, benchmarked against climatology, linear, RF, ANN and LSTM baselines | Manuscript in preparation; code released on publication |
 | [TWS100](https://github.com/Kishorehydro/TWS100) | MATLAB GUI for century-scale reconstruction, comparison with five published datasets, trends and SHAP sensitivity | Runs for any river basin larger than 63,000 km² |
 
-## 🌱 Learning in public
-I'm adding one project at a time as I learn industry geospatial ML tools:
+<details>
+<summary><b>🌱 Learning in public</b>: industry geospatial ML tools, one project at a time</summary>
 
 | # | Project | Tools | Status |
 |---|---|---|---|
@@ -73,6 +76,8 @@ I'm adding one project at a time as I learn industry geospatial ML tools:
 | 2 | Streamflow LSTMs on Indian catchments | neuralhydrology, SHAP | ⚪ next |
 | 3 | Flood mapping from Sentinel-1 radar | Google Earth Engine | ⚪ planned |
 | 4 | Fine-tuning a geospatial foundation model (Prithvi) | TerraTorch | ⚪ planned |
+
+</details>
 
 ## 📄 Publications
 - Anjaneyulu, R., **Garai, N.**, Abhishek, Zhao, W. (2026). Improved grid-based semi-centennial reconstruction and diagnostic assessment of global water storage leveraging ensemble machine learning. *Journal of Geodesy*. [doi:10.1007/s00190-026-02098-x](https://doi.org/10.1007/s00190-026-02098-x)
